@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choice Her</title>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    body {
+      background-color: #fdfbf7;
+      color: #333;
+    }
+
+    .top-bar {
+      background-color: #c0916a;
+      color: #ffffff;
+      text-align: center;
+      padding: 6px 10px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 5%;
+      background: #ffffff;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      color: #3d2212;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .nav-links a.active {
+      color: #c0916a;
+    }
+
+    .search-cart {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .search-box {
+      padding: 6px 15px;
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      outline: none;
+      width: 180px;
+    }
+
+    .icon-btn {
+      cursor: pointer;
+      font-size: 18px;
+      position: relative;
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      background: #8c532b;
+      color: #fff;
+      font-size: 11px;
+      border-radius: 50%;
+      padding: 2px 6px;
+    }
+
+    .hero {
+      background: #eceae7 url('asst/WhatsApp Image 2026-08-17 at 7.37.27 AM.jpeg') no-repeat center/cover;
+      height: 700px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 20px 5%;
+      border-radius: 12px;
+    }
+
+    .hero-overlay {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      color: #2c1a0e;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #444;
+      margin-bottom: 18px;
+    }
+
+    .btn-primary {
+      background-color: #8c532b;
+      color: #fff;
+      padding: 8px 24px;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 22px;
+      font-weight: 700;
+      color: #2c1a0e;
+      margin: 30px 0 20px 0;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 0 5%;
+      margin-bottom: 40px;
+    }
+
+    .product-card {
+      background: #ffffff;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 12px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .product-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 4px;
+    }
+
+    .product-price {
+      font-size: 14px;
+      font-weight: 700;
+      color: #2c1a0e;
+      margin-bottom: 10px;
+    }
+
+    .btn-whatsapp {
+      width: 100%;
+      background-color: #25d366;
+      color: white;
+      border: none;
+      padding: 8px 0;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      margin-top: 5px;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1ebd59;
+    }
+
+    .why-us {
+      background-color: #f7eedf;
+      padding: 30px 5%;
+      margin-top: 40px;
+    }
+
+    .features-grid {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .feature-item p {
+      font-weight: 600;
+      margin-top: 6px;
+      font-size: 14px;
+    }
+
+    footer {
+      background-color: #ece1d1;
+      padding: 30px 5%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 12px;
+      color: #444;
+    }
+
+    footer h4 {
+      margin-bottom: 8px;
+      color: #2c1a0e;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">সারা বাংলাদেশে ক্যাশ অন ডেলিভারি সুবিধা!</div>
+
+  <header class="navbar">
+    <div class="logo">Choice Her</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">হোম</a></li>
+      <li><a href="admin.html">অ্যাডমিন প্যানেল</a></li>
+    </ul>
+    <div class="search-cart">
+      <input type="text" id="searchInput" placeholder="পণ্য খুঁজুন..." class="search-box">
+      <span class="icon-btn">🛒<span class="cart-badge" id="cartCount">0</span></span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <!-- <div class="hero-overlay">
+      <h1>আপনার ঘরকে সাজান নিরিবিলি ছোঁয়ায়</h1>
+      <p>আমাদের নান্দনিক শোপিসের সমাহার দেখুন</p>
+      <a href="#" class="btn-primary">এখন কিনুন</a>
+    </div> -->
+  </section>
+
+  <h2 class="section-title">জনপ্রিয় পণ্য</h2>
+  <!-- ডাইনামিক প্রোডাক্ট শো করার এরিয়া -->
+  <div class="products" id="dynamicProducts">
+    <!-- জাভাস্ক্রিপ্ট দিয়ে প্রোডাক্ট ও হোয়াটসঅ্যাপ বাটন লোড হবে -->
+  </div>
+
+  <section class="why-us">
+    <h2 class="section-title">কেন আমাদের বেছে নেবেন?</h2>
+    <div class="features-grid">
+      <div class="feature-item"><span style="font-size:24px;">🛡️</span><p>গুণগত মান</p></div>
+      <div class="feature-item"><span style="font-size:24px;">🚚</span><p>নিরাপদ ডেলিভারি</p></div>
+      <div class="feature-item"><span style="font-size:24px;">🔄</span><p>সহজ রিটার্ন</p></div>
+      <div class="feature-item"><span style="font-size:24px;">🎧</span><p>২৪/৭ কাস্টমার সাপোর্ট</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <div><h4>Contact Us</h4><p>Bangladesh, NAG SAM</p></div>
+    <div><h4>Contact Us</h4><p>📞 +880 1243 8729</p><p>✉ niribilistore@gmail.com</p></div>
+  </footer>
+
+  <script>
+    const whatsappNumber = "8801993521983";
+
+    function loadProducts() {
+      const productContainer = document.getElementById('dynamicProducts');
+      // সরাসরি লোকালস্টোরেজ থেকে পণ্যগুলো রিড করা হচ্ছে
+      let products = JSON.parse(localStorage.getItem('niribiliProducts')) || [];
+
+      productContainer.innerHTML = '';
+      
+      if (products.length === 0) {
+        productContainer.innerHTML = '<p style="text-align:center; grid-column: 1/-1; padding: 20px;">কোনো পণ্য পাওয়া যায়নি। দয়া করে অ্যাডমিন প্যানেল থেকে পণ্য যুক্ত করুন।</p>';
+        return;
+      }
+
+      products.forEach((prod) => {
+        const message = encodeURIComponent(`আসসালামু আলাইকুম, আমি এই পণ্যটি অর্ডার করতে চাই:\nপণ্য: ${prod.name}\nমূল্য: ${prod.price}`);
+        const whatsappLink = `https://wa.me/${whatsappNumber}?text=${message}`;
+
+        productContainer.innerHTML += `
+          <div class="product-card">
+            <img src="${prod.img}" alt="${prod.name}">
+            <div class="product-title">${prod.name}</div>
+            <div class="product-price">${prod.price}</div>
+            <a href="${whatsappLink}" target="_blank" class="btn-whatsapp">
+              💬 WhatsApp-এ অর্ডার করুন
+            </a>
+          </div>
+        `;
+      });
+    }
+
+    window.onload = loadProducts;
+  </script>
+</body>
+</html>
